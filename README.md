@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:14532D&height=230&section=header&text=Aman%20Kumar%20Shrivastav&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Analyst%20%7C%20BI%20and%20Analytics&descSize=18&descAlignY=58" width="100%" alt="Aman Kumar Shrivastav, Senior Analyst" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:14532D&height=230&section=header&text=Aman%20Kumar%20Shrivastav&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analytics%20and%20Business%20Intelligence&descSize=18&descAlignY=58" width="100%" alt="Aman Kumar Shrivastav, Data Analytics and Business Intelligence" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=14B8A6&center=true&vCenter=true&width=700&lines=Senior+Analyst+at+Societe+Generale;Power+BI+%2B+SQL+%2B+Python;Dashboards+used+by+1%2C000%2B+stakeholders;Automating+the+boring+reports" alt="Senior Analyst at Societe Generale. Power BI, SQL and Python." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=14B8A6&center=true&vCenter=true&width=700&lines=Data+Analytics;Business+Intelligence;Power+BI+%2B+SQL+%2B+Python;Dashboards+used+by+1%2C000%2B+stakeholders;Automating+the+boring+reports" alt="Data Analytics and Business Intelligence" />
 
 <a href="https://linkedin.com/in/aman-kumar-shrivastav"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/Amanshreewastav01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="mailto:amanshrivastav010101@gmail.com"><img src="https://img.shields.io/badge/Email-14532D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -53,13 +53,18 @@ flowchart LR
 
 [**View my projects on LinkedIn**](https://linkedin.com/in/aman-kumar-shrivastav/details/projects/)
 
-### Also built: Power BI NPS Dashboard
-NPS performance of leading motorcycle brands in India, using dummy data for April 2024 to March 2025.
-
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1F3A,100:14532D&height=70&text=Toolkit&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="Toolkit" />
 
+<div align="center">
+
+| <img src="https://img.icons8.com/color/96/python--v1.png" width="56" alt="Python" /> | <img src="https://img.icons8.com/color/96/sql.png" width="56" alt="SQL" /> | <img src="https://img.icons8.com/color/96/power-bi.png" width="56" alt="Power BI" /> | <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="56" alt="Excel" /> | <img src="https://img.icons8.com/color/96/mysql-logo.png" width="56" alt="MySQL" /> | <img src="https://img.icons8.com/color/96/azure-1.png" width="56" alt="Azure" /> | <img src="https://img.icons8.com/color/96/sap.png" width="56" alt="SAP ERP" /> | <img src="https://img.icons8.com/color/96/github.png" width="56" alt="GitHub" /> |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Python** | **SQL** | **Power BI** | **Excel** | **MySQL** | **Azure** | **SAP ERP** | **GitHub** |
+
+</div>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,azure,github" alt="Python, MySQL, Azure, GitHub" /><br><br><img src="https://img.shields.io/badge/SQL-0B1F3A?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Python-14532D?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Power%20BI-B7791F?style=for-the-badge&logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/DAX-0B1F3A?style=for-the-badge&logoColor=white" alt="DAX" /> <img src="https://img.shields.io/badge/Power%20Query-14532D?style=for-the-badge&logoColor=white" alt="Power Query" /> <img src="https://img.shields.io/badge/Azure%20Databricks-C2410C?style=for-the-badge&logo=databricks&logoColor=white" alt="Azure Databricks" /> <img src="https://img.shields.io/badge/Excel-166534?style=for-the-badge&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/SAP%20ERP-1D4ED8?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ERP" /></p>
+  <img src="https://img.shields.io/badge/SQL-0B1F3A?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Python-14532D?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Power%20BI-B7791F?style=for-the-badge&logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/DAX-0B1F3A?style=for-the-badge&logoColor=white" alt="DAX" /> <img src="https://img.shields.io/badge/Power%20Query-14532D?style=for-the-badge&logoColor=white" alt="Power Query" /> <img src="https://img.shields.io/badge/Azure%20Databricks-C2410C?style=for-the-badge&logo=databricks&logoColor=white" alt="Azure Databricks" /> <img src="https://img.shields.io/badge/Excel-166534?style=for-the-badge&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/SAP%20ERP-1D4ED8?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ERP" /></p>
 
 ```mermaid
 mindmap
@@ -93,36 +98,11 @@ timeline
   Sep 2026 : Senior Analyst : Societe Generale
 ```
 
-<details open>
-<summary><b>Senior Analyst · Societe Generale</b> (Sep 2026 to present)</summary>
+<div align="center">
 
-- Support workforce planning and reporting with budget and staff data.
-- Automate recurring processes with Python and Power Query, and build Power BI dashboards for budget and headcount trends.
+<a href="https://github.com/Amanshreewastav01/Amanshreewastav01/raw/main/Resume.pdf"><img src="https://img.shields.io/badge/%E2%AC%87%20Download%20Resume-14532D?style=for-the-badge" height="45" alt="Download Resume" /></a>
 
-</details>
-
-<details>
-<summary><b>Data Analyst · TVS Motor Company</b> (May 2024 to Aug 2026)</summary>
-
-- Built Sales, NPS and EMS dashboards with filters by geography, dealer type and ICE/EV segment.
-- Wrote advanced SQL and validated data with Azure Databricks, MySQL Workbench and Python.
-- Automated SQL, Power BI and Excel MIS reporting, and supported SAP ERP processes.
-
-</details>
-
-<details>
-<summary><b>Senior Accounts Receivable · Infiniminds</b> (Nov 2023 to Mar 2024)</summary>
-
-- Managed invoicing and reconciliation with GST and TDS compliance, and built cash flow and AR ageing reports.
-
-</details>
-
-<details>
-<summary><b>Accounts Executive · J. Mahato &amp; Associates</b> (Dec 2021 to Aug 2023)</summary>
-
-- Handled accounting, financial statements and statutory submissions for multiple clients in Nepal.
-
-</details>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1F3A,100:14532D&height=70&text=Education%20and%20recognition&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="Education and recognition" />
 
