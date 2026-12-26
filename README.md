@@ -90,6 +90,17 @@ mindmap
   <img src="https://github-readme-streak-stats-eight.vercel.app?user=Amanshreewastav01&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAmanshreewastav01&query=%24.public_repos&label=Public%20repositories&color=0A66C2&style=for-the-badge" alt="Public repository count" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Amanshreewastav01&theme=tokyonight" width="100%" alt="Contributions over the past year" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Amanshreewastav01&theme=tokyonight" width="49%" alt="Commits, pull requests and issues" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Amanshreewastav01&theme=tokyonight" width="49%" alt="Repositories by language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Amanshreewastav01&theme=tokyonight" width="49%" alt="Commits by language" />
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amanshreewastav01/Amanshreewastav01/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/Amanshreewastav01/Amanshreewastav01/output/snake.svg" width="100%" alt="Animated snake moving across the contribution graph" />
