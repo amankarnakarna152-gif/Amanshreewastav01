@@ -55,8 +55,8 @@ flowchart LR
 
 <p align="center">
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
-  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge" alt="SQL" />
   <img src="https://img.shields.io/badge/Power%20BI-B7791F?style=for-the-badge" alt="Power BI" />
+  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge" alt="SQL" />
   <img src="https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge" alt="Azure Databricks" />
   <img src="https://img.shields.io/badge/SAP%20ERP-0FAAFF?style=for-the-badge" alt="SAP ERP" />
 </p>
