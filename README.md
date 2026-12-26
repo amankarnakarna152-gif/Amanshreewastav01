@@ -8,7 +8,7 @@
 
 <div align="center">
 
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="56" alt="" /> | <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="56" alt="📈" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="56" alt="" /> | <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnifying%20Glass%20Tilted%20Left.png" width="56" alt="🔍" /> |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2705/512.gif" width="56" alt="" /> |
 | :---: | :---: | :---: | :---: | :---: |
 | **Insights** | **Automation** | **Dashboards** | **KPI tracking** | **Data validation** |
 
@@ -87,10 +87,13 @@ mindmap
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,100:004182&height=70&text=GitHub%20activity&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="GitHub activity" />
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Amanshreewastav01&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=Amanshreewastav01&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Amanshreewastav01&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amanshreewastav01/Amanshreewastav01/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Amanshreewastav01/Amanshreewastav01/output/snake.svg" width="100%" alt="Animated snake moving across the contribution graph" />
+</picture>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,100:004182&height=70&text=Journey&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="Journey" />
 
