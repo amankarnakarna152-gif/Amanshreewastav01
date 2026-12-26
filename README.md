@@ -8,9 +8,15 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20&height=3" width="100%" alt="" />
+<div align="center">
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="32" alt="" /> About me, as a query
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4c8/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f50d/512.gif" width="56" alt="" /> |
+| :---: | :---: | :---: | :---: | :---: |
+| **Insights** | **Automation** | **Dashboards** | **KPI tracking** | **Data validation** |
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1F3A,100:14532D&height=70&text=About%20me%2C%20as%20a%20query&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="About me, as a query" />
 
 <img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated coding illustration" />
 
@@ -31,9 +37,7 @@ I bring 4+ years in business intelligence, sales and customer experience analyti
 | :---: | :---: | :---: |
 | stakeholders using my dashboards | dealers in Project Goldmine | across analytics and finance |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20&height=3" width="100%" alt="" />
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2b50/512.gif" width="32" alt="" /> Flagship: Project Goldmine
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1F3A,100:14532D&height=70&text=Flagship%3A%20Project%20Goldmine&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="Flagship: Project Goldmine" />
 
 **Channel performance and quality analytics** · TVS Motor Company · May 2024 to Aug 2026
 
@@ -52,11 +56,10 @@ flowchart LR
 ### Also built: Power BI NPS Dashboard
 NPS performance of leading motorcycle brands in India, using dummy data for April 2024 to March 2025.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1F3A,100:14532D&height=70&text=Toolkit&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="Toolkit" />
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="32" alt="" /> Toolkit
-
-<p align="center"><img src="https://img.shields.io/badge/SQL-0B1F3A?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Python-14532D?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Power%20BI-B7791F?style=for-the-badge&logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/DAX-0B1F3A?style=for-the-badge&logoColor=white" alt="DAX" /> <img src="https://img.shields.io/badge/Power%20Query-14532D?style=for-the-badge&logoColor=white" alt="Power Query" /> <img src="https://img.shields.io/badge/Azure%20Databricks-C2410C?style=for-the-badge&logo=databricks&logoColor=white" alt="Azure Databricks" /> <img src="https://img.shields.io/badge/Excel-166534?style=for-the-badge&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/SAP%20ERP-1D4ED8?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ERP" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,azure,github" alt="Python, MySQL, Azure, GitHub" /><br><br><img src="https://img.shields.io/badge/SQL-0B1F3A?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Python-14532D?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Power%20BI-B7791F?style=for-the-badge&logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/DAX-0B1F3A?style=for-the-badge&logoColor=white" alt="DAX" /> <img src="https://img.shields.io/badge/Power%20Query-14532D?style=for-the-badge&logoColor=white" alt="Power Query" /> <img src="https://img.shields.io/badge/Azure%20Databricks-C2410C?style=for-the-badge&logo=databricks&logoColor=white" alt="Azure Databricks" /> <img src="https://img.shields.io/badge/Excel-166534?style=for-the-badge&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/SAP%20ERP-1D4ED8?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ERP" /></p>
 
 ```mermaid
 mindmap
@@ -80,9 +83,7 @@ mindmap
       EMS
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20&height=3" width="100%" alt="" />
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32" alt="" /> Journey
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1F3A,100:14532D&height=70&text=Journey&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="Journey" />
 
 ```mermaid
 timeline
@@ -123,9 +124,7 @@ timeline
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20&height=3" width="100%" alt="" />
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="32" alt="" /> Education and recognition
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1F3A,100:14532D&height=70&text=Education%20and%20recognition&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="Education and recognition" />
 
 - **BBA, Finance and Accounting**, Bangalore University, 2018 to 2021
 - Recognised by senior leadership for high-impact dashboard automation and reporting solutions
@@ -133,6 +132,8 @@ timeline
 <div align="center">
 
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="60" alt="" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=14B8A6&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!;Let%E2%80%99s+turn+data+into+decisions" alt="Thanks for visiting" />
 
 **Have a data or reporting problem? [Let’s talk.](mailto:amanshrivastav010101@gmail.com)**
 
