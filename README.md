@@ -10,9 +10,9 @@
 
 <div align="center">
 
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4c8/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f50d/512.gif" width="56" alt="" /> |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="56" alt="" /> | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="56" alt="" /> | 📈 | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="56" alt="" /> | 🔍 |
 | :---: | :---: | :---: | :---: | :---: |
-| **Insights** | **Automation** | **Dashboards** | **KPI tracking** |
+| **Insights** | **Automation** | **Dashboards** | **KPI tracking** | **Data validation** |
 
 </div>
 
@@ -33,7 +33,7 @@ I bring 4+ years in business intelligence, sales and customer experience analyti
 
 <br clear="both">
 
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="48" alt="" /><br>**1,000+** | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="48" alt="" /><br>**27 → 120+** | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f3/512.gif" width="48" alt="" /><br>**4+ years** |
+| 📊<br>**1,000+** | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="48" alt="" /><br>**27 → 120+** | ⏳<br>**4+ years** |
 | :---: | :---: | :---: |
 | stakeholders using my dashboards | dealers in Project Goldmine | across analytics and finance |
 
