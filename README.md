@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:004182&height=230&section=header&text=Aman%20Kumar%20Shrivastav&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analytics%20and%20Business%20Intelligence&descSize=18&descAlignY=58" width="100%" alt="Aman Kumar Shrivastav, Data Analytics and Business Intelligence" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=14B8A6&center=true&vCenter=true&width=700&lines=Data+Analytics;Business+Intelligence;Power+BI+%2B+SQL+%2B+Python;Dashboards+used+by+1%2C000%2B+stakeholders;Automating+the+boring+reports" alt="Data Analytics and Business Intelligence" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:004182&height=230&section=header&text=Aman%20Kumar%20Shrivastav&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analytics%20%7C%20Business%20Analytics&descSize=18&descAlignY=58" width="100%" alt="Aman Kumar Shrivastav, Data Analytics | Business Analytics" />
 
 <a href="https://linkedin.com/in/aman-kumar-shrivastav"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/Amanshreewastav01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="mailto:amanshrivastav010101@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -57,14 +55,8 @@ flowchart LR
 
 <p align="center">
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
-  <img src="https://img.shields.io/badge/Power%20Query-0F766E?style=for-the-badge" alt="Power Query" />
   <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge" alt="MySQL" />
   <img src="https://img.shields.io/badge/Power%20BI-B7791F?style=for-the-badge" alt="Power BI" />
-  <img src="https://img.shields.io/badge/DAX-7C3AED?style=for-the-badge" alt="DAX" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge" alt="Python" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure" />
   <img src="https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge" alt="Azure Databricks" />
   <img src="https://img.shields.io/badge/SAP%20ERP-0FAAFF?style=for-the-badge" alt="SAP ERP" />
 </p>
@@ -89,6 +81,7 @@ mindmap
       Sales
       NPS
       EMS
+      Finance
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,100:004182&height=70&text=Journey&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%" alt="Journey" />
